@@ -397,16 +397,13 @@ h2 {
 .section-cta svg { width: 16px; height: 16px; transition: transform 0.2s; }
 .section-cta:hover svg { transform: translateX(3px); }
 
-/* ═══ PROJEKTY (grid 4 kart luzem bez panelu wrappera) ═══ */
+/* ═══ PROJEKTY (grid 2 kart luzem bez panelu wrappera) ═══ */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 18px;
 }
 
-@media (max-width: 1000px) {
-  .projects-grid { grid-template-columns: repeat(2, 1fr); }
-}
 @media (max-width: 540px) {
   .projects-grid { grid-template-columns: 1fr; }
 }
@@ -433,7 +430,7 @@ h2 {
 .project.no-link:hover { transform: none; border-color: var(--border); }
 
 .project-thumb {
-  aspect-ratio: 1.4;
+  aspect-ratio: 2.4;
   background: var(--bg-inner);
   display: flex;
   align-items: center;
@@ -815,8 +812,6 @@ footer {
 
 .project:nth-child(1) { transition-delay: 0ms; }
 .project:nth-child(2) { transition-delay: 80ms; }
-.project:nth-child(3) { transition-delay: 160ms; }
-.project:nth-child(4) { transition-delay: 240ms; }
 </style>
 </head>
 <body>
@@ -937,27 +932,6 @@ footer {
         </div>
       </a>
 
-      <a href="https://skudev.pl/ps5-vault/" class="project reveal">
-        <div class="project-thumb">🎮</div>
-        <div class="project-body">
-          <h3>PS5 Vault</h3>
-          <p class="project-desc">
-            Tracker kolekcji gier. Realny koszt kolekcji, godziny grania, premiery. Import ze Steam, Xboxa, PSN i Playnite.
-          </p>
-          <div class="project-foot">
-            <div class="project-tags">
-              <span class="tag">Google Play</span>
-              <span class="tag">7 języków</span>
-            </div>
-            <div class="project-arrow">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </div>
-          </div>
-        </div>
-      </a>
-
       <a href="https://skudev.pl/metal-vault/" class="project reveal">
         <div class="project-thumb">🎸</div>
         <div class="project-body">
@@ -969,28 +943,6 @@ footer {
             <div class="project-tags">
               <span class="tag">Google Play</span>
               <span class="tag">PL/EN/DE</span>
-            </div>
-            <div class="project-arrow">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </div>
-          </div>
-        </div>
-      </a>
-
-      <a href="https://skudev.pl/sidegig/" class="project reveal">
-        <div class="project-thumb">💸</div>
-        <div class="project-body">
-          <h3>Sidegig</h3>
-          <p class="project-desc">
-            Ile naprawdę zostaje z dorabiania: zlecenia, odsprzedaż, kolekcje, inwestycje i najem w jednym rachunku. Z prowizjami, w każdej walucie.
-          </p>
-          <div class="project-foot">
-            <div class="project-tags">
-              <span class="tag">Przeglądarka</span>
-              <span class="tag tag-dev">Android wkrótce</span>
-              <span class="tag">9 języków</span>
             </div>
             <div class="project-arrow">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1046,7 +998,7 @@ footer {
           W dzień pracuję w banku. Wieczorami koduję.
         </p>
         <p>
-          Każdy projekt wyszedł z konkretnej sytuacji. <strong>Dziecko dostało gorączki</strong> i okazało się że nie ma sensownej apki po polsku która powie mi co mam robić. Zrobiłem. Kupa gier w PS Store i nie pamiętam co mam, zrobiłem. Płyty metalowe się mnożą, robię kolejną. Zlecenia i sprzedaż po godzinach, a nie wiadomo, ile z tego zostaje — powstał Sidegig.
+          Każdy projekt wyszedł z konkretnej sytuacji. <strong>Dziecko dostało gorączki</strong> i okazało się że nie ma sensownej apki po polsku która powie mi co mam robić. Zrobiłem. Płyty metalowe się mnożą, zrobiłem kolejną.
         </p>
         <p>
           Nie sprzedaję rewolucji, nie mam podcastu o produktivity. Po prostu robię rzeczy które mi brakowały.
@@ -1154,11 +1106,10 @@ footer {
       </div>
 
       <div class="footer-col">
-        <h5>Now · wrzesień 2026</h5>
+        <h5>Now · grudzień 2026</h5>
         <ul>
           <li>Spokojny Rodzic, w Google Play</li>
           <li><a href="/poradnik/">Poradnik dla rodziców</a></li>
-          <li>PS5 Vault, w Google Play</li>
           <li>Metal Vault, w Google Play</li>
           <li>skudev.pl, ta strona</li>
         </ul>
