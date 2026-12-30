@@ -21,7 +21,7 @@ export default {
     related: 'Read next',
     appSuffix: 'No ads, 14 days of Premium free.',
     articleDisclaimer: 'This article is for information only and does not replace medical advice. If something worries you, contact a doctor. In an emergency, call your local emergency number.',
-    footer: 'Calm Parent · a <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a> project · 2026',
+    footer: 'Calm Parent · a <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a> project',
     privacy: 'privacy',
   },
   landing: {

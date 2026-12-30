@@ -22,7 +22,7 @@ export default {
     related: 'À lire aussi',
     appSuffix: 'Sans publicité, 14 jours de Premium offerts.',
     articleDisclaimer: 'Cet article est informatif et ne remplace pas l’avis d’un médecin. En cas de doute, contactez un médecin. En cas d’urgence vitale, appelez le 15 ou le 112.',
-    footer: 'Calm Parent · un projet <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a> · 2026',
+    footer: 'Calm Parent · un projet <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a>',
     privacy: 'confidentialité',
   },
   landing: {

@@ -21,7 +21,7 @@ export default {
     related: 'Weiterlesen',
     appSuffix: 'Ohne Werbung, 14 Tage Premium gratis.',
     articleDisclaimer: 'Dieser Artikel dient nur der Information und ersetzt keine ärztliche Beratung. Wenn Sie etwas beunruhigt, wenden Sie sich an einen Arzt. Im Notfall rufen Sie die 112 an.',
-    footer: 'Calm Parent · ein Projekt von <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a> · 2026',
+    footer: 'Calm Parent · ein Projekt von <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a>',
     privacy: 'datenschutz',
   },
   landing: {

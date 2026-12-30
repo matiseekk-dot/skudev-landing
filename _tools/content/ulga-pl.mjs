@@ -1,5 +1,5 @@
 // Kalkulator ulgi na dziecko w PIT (ulga prorodzinna), tylko PL.
-// Stan prawny: październik 2026 (sprawdzone 8 paź 2026): ustawa o PIT, art. 27f.
+// PIT za 2026 rok, składany w 2027 (sprawdzone 30 gru 2026): ustawa o PIT, art. 27f.
 // Kwoty bez zmian od lat: 92,67 zł miesięcznie na 1. i 2. dziecko, 166,67 zł na 3., 225 zł na 4. i kolejne.
 // Przy jednym dziecku limit dochodu: 112 000 zł (małżonkowie łącznie, samotny rodzic), 56 000 zł (pozostali).
 // Niewykorzystana ulga wraca jako zwrot, najwyżej do sumy zapłaconych składek społecznych i zdrowotnych.
@@ -7,7 +7,7 @@
 export const ULGA_RULES = {
   monthly: [92.67, 92.67, 166.67, 225],   // indeks = kolejność dziecka, dalej jak ostatni
   limits: { married: 112000, single: 112000, other: 56000 },
-  adultChildIncome2025: '22 546,92 zł',   // 12 x renta socjalna od 1 marca 2025
+  adultChildIncome2026: '23 741,88 zł',   // 12 x renta socjalna od 1 marca 2026 (1978,49 zł)
 }
 
 export const ulgaCalc = {
@@ -16,14 +16,15 @@ export const ulgaCalc = {
   onlyLangs: ['pl'],
   slug: 'kalkulator-ulgi-na-dziecko',
   emoji: '🧾',
-  title: 'Kalkulator ulgi na dziecko 2026 (PIT)',
-  metaTitle: 'Ulga na dziecko 2026: kalkulator PIT i dodatkowy zwrot',
-  description: 'Policz ulgę na dziecko w PIT za 2026 rok: 1112,04 zł na pierwsze i drugie dziecko, 2000,04 zł na trzecie, 2700 zł na czwarte i kolejne. Sprawdź limit dochodu i ile wróci jako dodatkowy zwrot.',
+  updated: '2026-12-30',
+  title: 'Kalkulator ulgi na dziecko 2027 (PIT za 2026 rok)',
+  metaTitle: 'Ulga na dziecko 2027: kalkulator PIT za 2026 i dodatkowy zwrot',
+  description: 'Policz ulgę na dziecko w PIT za 2026 rok, składanym w 2027: 1112,04 zł na pierwsze i drugie dziecko, 2000,04 zł na trzecie, 2700 zł na czwarte i kolejne. Sprawdź limit dochodu i ile wróci jako dodatkowy zwrot.',
   teaser: 'Ile odliczysz i ile wróci jako zwrot.',
   answer: 'Ulga na dziecko wynosi 1112,04 zł rocznie na pierwsze i drugie dziecko, 2000,04 zł na trzecie i 2700 zł na czwarte i każde kolejne. Przy jednym dziecku obowiązuje limit dochodu: 112 000 zł dla małżonków łącznie i samotnych rodziców, 56 000 zł dla pozostałych. Przy dwojgu i więcej dzieciach limitu nie ma, a ulga, której nie da się odliczyć od podatku, wraca jako zwrot do wysokości zapłaconych składek.',
   form: {
     kids: 'Na ile dzieci przysługuje ulga?',
-    kidsHint: 'Dzieci do 18 lat, a pełnoletnie uczące się do 25 lat, jeśli ich dochód nie przekroczył limitu (za 2025 rok: 22 546,92 zł).',
+    kidsHint: 'Dzieci do 18 lat, a pełnoletnie uczące się do 25 lat, jeśli ich dochód nie przekroczył limitu (za 2026 rok: 23 741,88 zł).',
     born: 'Najmłodsze dziecko urodziło się w tym roku podatkowym?',
     bornNo: 'nie, wcześniej',
     months: ['w styczniu', 'w lutym', 'w marcu', 'w kwietniu', 'w maju', 'w czerwcu', 'w lipcu', 'w sierpniu', 'we wrześniu', 'w październiku', 'w listopadzie', 'w grudniu'],
@@ -69,7 +70,7 @@ export const ulgaCalc = {
     { h2: 'Dodatkowy zwrot niewykorzystanej ulgi' },
     { p: 'Jeśli ulga jest wyższa niż podatek, różnica wraca jako zwrot z urzędu skarbowego. Zwrot nie może przekroczyć sumy zapłaconych składek na ubezpieczenia społeczne i zdrowotne (w małżeństwie obojga małżonków). Dzięki temu na ulgę mogą liczyć także rodzice o niskich dochodach.' },
     { h2: 'Jak odliczyć ulgę' },
-    { p: 'Ulgę wpisuje się w załączniku PIT/O do zeznania PIT-37 albo PIT-36. W usłudze Twój e-PIT przed zatwierdzeniem zeznania sprawdź, czy ulga jest uwzględniona i czy dane dzieci się zgadzają.' },
+    { p: 'Zeznanie za 2026 rok składa się od 15 lutego do 30 kwietnia 2027 r. Ulgę wpisuje się w załączniku PIT/O do zeznania PIT-37 albo PIT-36. W usłudze Twój e-PIT przed zatwierdzeniem zeznania sprawdź, czy ulga jest uwzględniona i czy dane dzieci się zgadzają.' },
   ],
   faq: [
     { q: 'Ile wynosi ulga na pierwsze dziecko?', a: '1112,04 zł rocznie, czyli 92,67 zł za każdy miesiąc. Przy jednym dziecku obowiązuje limit dochodu 112 000 zł albo 56 000 zł.' },
@@ -81,6 +82,6 @@ export const ulgaCalc = {
     'Ustawa z 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, art. 27f (ulga na dzieci)',
     'podatki.gov.pl: ulga na dzieci, załącznik PIT/O',
   ],
-  disclaimer: 'Kalkulator liczy orientacyjnie, według przepisów z października 2026 r. Ostateczną kwotę ustalasz w zeznaniu podatkowym; przy nietypowej sytuacji zapytaj doradcę podatkowego albo Krajową Informację Skarbową.',
+  disclaimer: 'Kalkulator liczy orientacyjnie, dla PIT za 2026 rok (sprawdzone 30 grudnia 2026 r.). Ostateczną kwotę ustalasz w zeznaniu podatkowym; przy nietypowej sytuacji zapytaj doradcę podatkowego albo Krajową Informację Skarbową.',
   related: [],
 }

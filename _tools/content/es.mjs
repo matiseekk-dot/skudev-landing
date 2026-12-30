@@ -21,7 +21,7 @@ export default {
     related: 'Lee también',
     appSuffix: 'Sin anuncios, 14 días de Premium gratis.',
     articleDisclaimer: 'Este artículo es informativo y no sustituye el consejo médico. Si algo te preocupa, consulta con un médico. En caso de emergencia, llama al 112.',
-    footer: 'Calm Parent · un proyecto de <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a> · 2026',
+    footer: 'Calm Parent · un proyecto de <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a>',
     privacy: 'privacidad',
   },
   landing: {

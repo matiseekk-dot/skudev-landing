@@ -1,5 +1,5 @@
 // Kalkulator urlopu macierzyńskiego i rodzicielskiego (daty), tylko PL.
-// Stan prawny: październik 2026 (sprawdzone 7 paź 2026): Kodeks pracy, dział ósmy
+// Stan na 2027 rok (sprawdzone 30 gru 2026): Kodeks pracy, dział ósmy
 // (art. 180 i nast.: urlop macierzyński, uzupełniający urlop macierzyński od 19 marca 2025,
 // urlop rodzicielski art. 182(1a), urlop ojcowski art. 182(3)).
 // Zmiana przepisów = zmiana tutaj (LEAVE_RULES) i w tekstach poniżej.
@@ -25,9 +25,10 @@ export const leaveCalc = {
   onlyLangs: ['pl'],
   slug: 'kalkulator-urlopu-macierzynskiego',
   emoji: '🗓️',
-  title: 'Kalkulator urlopu macierzyńskiego i rodzicielskiego 2026',
-  metaTitle: 'Kalkulator urlopu macierzyńskiego 2026: daty i powrót do pracy',
-  description: 'Policz daty urlopu macierzyńskiego, rodzicielskiego, 9 tygodni drugiego rodzica i ojcowskiego na 2026 rok. Z dniem powrotu do pracy, terminami wniosków i nowym urlopem uzupełniającym dla rodziców wcześniaków.',
+  title: 'Kalkulator urlopu macierzyńskiego i rodzicielskiego 2027',
+  updated: '2026-12-30',
+  metaTitle: 'Kalkulator urlopu macierzyńskiego 2027: daty i powrót do pracy',
+  description: 'Policz daty urlopu macierzyńskiego, rodzicielskiego, 9 tygodni drugiego rodzica i ojcowskiego na 2027 rok. Z dniem powrotu do pracy, terminami wniosków i urlopem uzupełniającym dla rodziców wcześniaków.',
   teaser: 'Kiedy kończy się urlop i wracasz do pracy.',
   answer: 'Urlop macierzyński trwa 20 tygodni przy jednym dziecku (przy bliźniętach 31), a potem przysługuje urlop rodzicielski: 41 tygodni (43 przy więcej niż jednym dziecku), z czego 9 tygodni tylko dla drugiego rodzica. Mama, która bierze wszystko, co może, wraca do pracy po 52 tygodniach od porodu. Rodzicom wcześniaków i dzieci leżących w szpitalu przysługuje dodatkowo do 15 tygodni urlopu uzupełniającego.',
   form: {
@@ -90,6 +91,6 @@ export const leaveCalc = {
     'Nowelizacja Kodeksu pracy wprowadzająca uzupełniający urlop macierzyński, obowiązuje od 19 marca 2025 r.',
     'gov.pl i ZUS: urlopy i zasiłek macierzyński',
   ],
-  disclaimer: 'Kalkulator liczy orientacyjnie, według przepisów z października 2026 r. Dokładne daty ustala pracodawca na podstawie Twoich wniosków.',
+  disclaimer: 'Kalkulator liczy orientacyjnie, według zasad na 2027 rok (sprawdzone 30 grudnia 2026 r.). Dokładne daty ustala pracodawca na podstawie Twoich wniosków.',
   related: ['bag', 'labor'],
 }

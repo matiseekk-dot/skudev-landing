@@ -1,5 +1,5 @@
 // Kalkulator zasiłku macierzyńskiego i kreator "co mi przysługuje" (tylko PL).
-// Stan prawny: październik 2026 (sprawdzone 5 paź 2026): ustawa zasiłkowa,
+// Stan na 2027 rok (sprawdzone 30 gru 2026; płaca minimalna 2027: Dz.U. 2026 poz. 1213): ustawa zasiłkowa,
 // Kodeks pracy, ustawa o świadczeniach rodzinnych, ZUS (800+, Aktywny rodzic).
 // Kwoty i progi trzymamy tutaj w jednym miejscu: zmiana przepisów = zmiana tu.
 
@@ -24,9 +24,10 @@ export const benefitsCalc = {
   onlyLangs: ['pl'],
   slug: 'kalkulator-zasilku-macierzynskiego',
   emoji: '💶',
-  title: 'Kalkulator zasiłku macierzyńskiego 2026',
-  metaTitle: 'Kalkulator zasiłku macierzyńskiego 2026: 81,5% czy 100% i 70%?',
-  description: 'Policz zasiłek macierzyński na 2026 rok: kwotę brutto i na rękę, wariant 81,5% przez cały okres albo 100% i potem 70%. Dla umowy o pracę, działalności i bez ubezpieczenia.',
+  title: 'Kalkulator zasiłku macierzyńskiego 2027',
+  updated: '2026-12-30',
+  metaTitle: 'Kalkulator zasiłku macierzyńskiego 2027: 81,5% czy 100% i 70%?',
+  description: 'Policz zasiłek macierzyński na 2027 rok: kwotę brutto i na rękę, wariant 81,5% przez cały okres albo 100% i potem 70%. Dla umowy o pracę, działalności i bez ubezpieczenia.',
   teaser: 'Ile dostaniesz i który wariant wybrać.',
   answer: 'Zasiłek macierzyński liczy się od średniej pensji brutto z ostatnich 12 miesięcy pomniejszonej o 13,71% składek. Za urlop macierzyński dostajesz 100%, za rodzicielski 70%, a jeśli w ciągu 21 dni od porodu złożysz wniosek o oba urlopy, 81,5% przez cały okres. Łącznie oba warianty dają prawie tyle samo.',
   form: {
@@ -61,13 +62,14 @@ export const benefitsCalc = {
     other: '9 tygodni drugiego rodzica (70%)',
     benefit: 'Świadczenie rodzicielskie',
     benefitHint: '1000 zł miesięcznie na rękę (bez podatku), bez kryterium dochodowego. Wniosek w gminie albo ośrodku pomocy społecznej, najlepiej w ciągu 3 miesięcy od porodu.',
-    netNote: 'Na rękę orientacyjnie: po 12% zaliczki na podatek, bez składki zdrowotnej. Z PIT-2 złożonym w ZUS albo u pracodawcy wypłata rośnie o 300 zł miesięcznie.',
+    netNote: 'Na rękę orientacyjnie: po 12% zaliczki na podatek, bez składki zdrowotnej. Z PIT-2 złożonym w ZUS albo u pracodawcy wypłata rośnie o 300 zł miesięcznie. Na umowie o pracę na pełny etat podstawa nie może być niższa niż 4271,36 zł, jeśli prawo do zasiłku powstało w 2027 roku.',
     minNote: 'Zasiłek nie może być niższy niż 1000 zł miesięcznie.',
     error: 'Wpisz kwotę większą od zera.',
   },
   blocks: [
     { h2: 'Od czego zależy zasiłek' },
     { p: 'Podstawą jest średnie wynagrodzenie brutto z 12 miesięcy przed porodem, pomniejszone o 13,71% składek na ubezpieczenia społeczne. U przedsiębiorcy liczy się średnia zadeklarowana podstawa składek z tego okresu. Gdy ubezpieczenie trwa krócej niż 12 miesięcy, ZUS bierze pełne miesiące, które są.' },
+    { p: 'Na umowie o pracę na pełny etat podstawa nie może być niższa niż płaca minimalna po odjęciu 13,71% składek. Gdy prawo do zasiłku powstało w 2027 roku, to 4271,36 zł (4950 zł brutto minus składki). Jeśli Twoja średnia z ostatnich 12 miesięcy jest niższa niż 4950 zł brutto, a pracujesz na pełny etat, wpisz w kalkulatorze 4950 zł.' },
     { h2: '81,5% czy 100% i 70%?' },
     { p: 'Wniosek o urlop macierzyński i rodzicielski złożony w ciągu 21 dni od porodu daje 81,5% podstawy przez cały okres. Bez takiego wniosku dostajesz 100% za 20 tygodni urlopu macierzyńskiego, a potem 70% za urlop rodzicielski. Łącznie wychodzi prawie tyle samo, różni się tylko rozłożenie pieniędzy w czasie.' },
     { h2: '9 tygodni dla drugiego rodzica' },
@@ -87,7 +89,7 @@ export const benefitsCalc = {
     'Ustawa z 28 listopada 2003 r. o świadczeniach rodzinnych: świadczenie rodzicielskie',
     'ZUS: Zasiłek macierzyński (zus.pl)',
   ],
-  disclaimer: 'Kalkulator liczy orientacyjnie, według przepisów z października 2026 r. Dokładną kwotę wylicza ZUS albo pracodawca.',
+  disclaimer: 'Kalkulator liczy orientacyjnie, według zasad na 2027 rok (sprawdzone 30 grudnia 2026 r.). Dokładną kwotę wylicza ZUS albo pracodawca.',
   related: ['bag', 'labor'],
 }
 
@@ -130,7 +132,7 @@ export const WIZARD_ITEMS = [
   { id: 'active', when: 'all', from: { m: 12 },
     title: 'Aktywny rodzic',
     amount: '1500 zł albo 500 zł miesięcznie',
-    text: 'Od 12. do 35. miesiąca życia dziecka. „Aktywni rodzice w pracy” 1500 zł, gdy oboje pracujecie, „Aktywnie w żłobku” do 1500 zł na żłobek albo „Aktywnie w domu” 500 zł. Wniosek w ZUS przez internet.' },
+    text: 'Od 12. do 35. miesiąca życia dziecka: „Aktywni rodzice w pracy” 1500 zł, gdy oboje pracujecie (w 2027 roku każde z Was od podstawy składek co najmniej 2475 zł brutto, przy działalności na preferencyjnym ZUS próg jest niższy), albo „Aktywnie w domu” 500 zł. „Aktywnie w żłobku” do 1500 zł przysługuje na dziecko w żłobku, także młodsze niż 12 miesięcy. Wniosek w ZUS przez internet.' },
   { id: 'pit', when: 'all', due: { taxYear: true },
     title: 'Ulga na dziecko w PIT',
     amount: '1112,04 zł rocznie na pierwsze i drugie dziecko',
@@ -145,8 +147,9 @@ export const benefitsWizard = {
   slug: 'co-mi-przysluguje-po-urodzeniu-dziecka',
   emoji: '📋',
   title: 'Co mi przysługuje po urodzeniu dziecka?',
-  metaTitle: 'Co przysługuje po urodzeniu dziecka w 2026: świadczenia i terminy wniosków',
-  description: 'Sprawdź w minutę, jakie świadczenia przysługują Ci po urodzeniu dziecka w 2026 roku: 800 plus, becikowe, zasiłek macierzyński albo świadczenie rodzicielskie, Aktywny rodzic. Z terminami wniosków do kalendarza.',
+  updated: '2026-12-30',
+  metaTitle: 'Co przysługuje po urodzeniu dziecka w 2027: świadczenia i terminy wniosków',
+  description: 'Sprawdź w minutę, jakie świadczenia przysługują Ci po urodzeniu dziecka w 2027 roku: 800 plus, becikowe, zasiłek macierzyński albo świadczenie rodzicielskie, Aktywny rodzic. Z terminami wniosków do kalendarza.',
   teaser: 'Świadczenia i terminy wniosków w minutę.',
   answer: 'Każdemu rodzicowi przysługuje 800 plus, a do tego zasiłek macierzyński (z ubezpieczeniem chorobowym) albo świadczenie rodzicielskie 1000 zł (bez ubezpieczenia). Becikowe i dodatek z tytułu urodzenia zależą od dochodu. Najpilniejsze terminy to 21 dni: zgłoszenie urodzenia i wniosek o zasiłek 81,5%.',
   form: {
@@ -184,7 +187,7 @@ export const benefitsWizard = {
   faq: [
     { q: 'Czy becikowe przysługuje każdemu?', a: 'Nie. Becikowe (1000 zł) dostaniesz przy dochodzie do 1922 zł netto na osobę w rodzinie i gdy mama była pod opieką lekarza albo położnej od 10. tygodnia ciąży.' },
     { q: 'Co, jeśli nie mam umowy o pracę?', a: 'Bez ubezpieczenia chorobowego przysługuje świadczenie rodzicielskie: 1000 zł miesięcznie przez 52 tygodnie, niezależnie od dochodu.' },
-    { q: 'Od kiedy jest Aktywny rodzic?', a: 'Od 12. do 35. miesiąca życia dziecka. Wysokość zależy od tego, czy oboje rodzice pracują, czy dziecko chodzi do żłobka, czy zostaje w domu.' },
+    { q: 'Od kiedy jest Aktywny rodzic?', a: 'Od 12. do 35. miesiąca życia dziecka, a dopłata do żłobka także wcześniej, od dnia, gdy dziecko zaczyna do niego chodzić. Wysokość zależy od tego, czy oboje rodzice pracują, czy dziecko chodzi do żłobka, czy zostaje w domu.' },
   ],
   sources: [
     'Ustawa z 28 listopada 2003 r. o świadczeniach rodzinnych (becikowe, zasiłek rodzinny, świadczenie rodzicielskie)',
@@ -193,6 +196,6 @@ export const benefitsWizard = {
     'Kodeks pracy: urlop macierzyński, rodzicielski i ojcowski',
     'gov.pl (Ministerstwo Rodziny, Pracy i Polityki Społecznej) i ZUS',
   ],
-  disclaimer: 'Lista ma charakter informacyjny, stan prawny z października 2026 r. Kwoty i kryteria sprawdź w gminie albo w ZUS przed złożeniem wniosku.',
+  disclaimer: 'Lista ma charakter informacyjny, kwoty na 2027 rok (sprawdzone 30 grudnia 2026 r.). Od 1 listopada 2027 r. kwoty i progi świadczeń rodzinnych (becikowe, zasiłek rodzinny, świadczenie rodzicielskie) mogą się zmienić. Kwoty i kryteria sprawdź w gminie albo w ZUS przed złożeniem wniosku.',
   related: ['exams', 'bag'],
 }

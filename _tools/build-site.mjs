@@ -1197,12 +1197,12 @@ function sitemap() {
   const groups = [
     alternates(landingUrl),
     alternates(indexUrl),
-    ...pl.tools.map(tool => alternates(X => toolUrlOrNull(X, tool.id))),
+    ...pl.tools.map(tool => alternates(X => toolUrlOrNull(X, tool.id)).map(x => ({ ...x, updated: tool.updated }))),
     ...pl.articles.map(a => alternates(X => articleUrlOrNull(X, a.id)).filter(x => !x.missing)),
   ]
   const entries = groups.map(alts => alts.filter(x => !x.missing)).flatMap(alts => alts.map(a => `  <url>
     <loc>${a.href}</loc>
-    <lastmod>${UPDATED}</lastmod>
+    <lastmod>${a.updated || UPDATED}</lastmod>
 ${alts.map(x => `    <xhtml:link rel="alternate" hreflang="${x.lang}" href="${x.href}"/>`).join('\n')}
   </url>`))
   return `<?xml version="1.0" encoding="UTF-8"?>

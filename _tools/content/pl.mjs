@@ -21,7 +21,7 @@ export default {
     related: 'Przeczytaj też',
     appSuffix: 'Bez reklam, 14 dni Premium za darmo.',
     articleDisclaimer: 'Ten artykuł ma charakter informacyjny i nie zastępuje porady lekarza. Gdy coś Cię niepokoi, skontaktuj się z lekarzem. W zagrożeniu życia dzwoń 112.',
-    footer: 'Spokojny Rodzic · projekt <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a> · 2026',
+    footer: 'Spokojny Rodzic · projekt <a href="/" style="color:var(--accent-dim);text-decoration:none;">skudev</a>',
     privacy: 'prywatność',
   },
   landing: {
